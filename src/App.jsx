@@ -1,5 +1,6 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
 import { AuthProvider } from "./context/AuthContext";
 import Home from "./pages/Home";
 import Products from "./pages/Products";
@@ -46,6 +47,7 @@ function App() {
         <Route path="/order-confirmation/:orderNumber" element={<OrderConfirmation />}/>
         <Route path="/account/orders/:orderNumber/track" element={<OrderTracking />}/>
       </Routes>
+      <Footer />
        </CartProvider>
        </AuthProvider>
     // </BrowserRouter>
